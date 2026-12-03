@@ -1,0 +1,31 @@
+{
+ "app_version": 141,
+ "bootstrap": 1,
+ "notes": "",
+ "files": [
+  {
+   "name": "core.js",
+   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v141/u141-core.js.bin",
+   "size": 347939,
+   "sha256": "5a39ccef211ad3f992ca862eac9be82ac43f250112aee53e8f213ca5f9a3fdff"
+  },
+  {
+   "name": "preload.js",
+   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v141/u141-preload.js.bin",
+   "size": 1251,
+   "sha256": "671e4e0039a186a5449fd571eb3fcfbaec04086df418998a70fe0ed1908ca29e"
+  },
+  {
+   "name": "updater-lib.js",
+   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v141/u141-updater-lib.js.bin",
+   "size": 5319,
+   "sha256": "fd8afad6da2693e68465f58602a9a8d00857299c6c3f763218027c00a2352d18"
+  },
+  {
+   "name": "karam-server.exe",
+   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v141/u141-karam-server.exe.bin",
+   "size": 7317504,
+   "sha256": "de78cd4880bc305b2284560b51bdf74e2af72e502b0306df463d3151b68c8321"
+  }
+ ]
+}
