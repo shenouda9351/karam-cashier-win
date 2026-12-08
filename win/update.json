@@ -1,13 +1,13 @@
 {
- "app_version": 308,
+ "app_version": 310,
  "bootstrap": 1,
- "notes": "v308: refuses a foreign server on 47831 (kills the port owner, message is last resort), engine must carry our build marker, staged engine without the marker is ignored, menu bar visible without Alt + Ctrl+Shift+U",
+ "notes": "v310: engine only - the null DOM query at line 5484 that threw before init() and left the screen black is guarded, the update UI can no longer kill the boot, and an error hook is installed as the first statement",
  "files": [
   {
    "name": "engine.js",
-   "size": 1150660,
-   "sha256": "f5454c0031266c19bf4240e0883db197d76afba1a6985965d98165285dbbc0a1",
-   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v301-offline-full/engine.js"
+   "size": 1151840,
+   "sha256": "00b852a37536ff2d2288290638ebb5401792a72cad779babd535a6a476471409",
+   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v301-offline-full/engine-v310.js"
   },
   {
    "name": "core.js",
