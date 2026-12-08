@@ -1,19 +1,19 @@
 {
- "app_version": 308,
+ "app_version": 309,
  "bootstrap": 1,
- "notes": "v308: refuses a foreign server on 47831 (kills the port owner, message is last resort), engine must carry our build marker, staged engine without the marker is ignored, menu bar visible without Alt + Ctrl+Shift+U",
+ "notes": "v309: 6s timeout around preUpgradeSnap so a stuck DB can never hang the boot silently, and the failure page copies the whole data folder and says where it is",
  "files": [
   {
    "name": "engine.js",
-   "size": 1150660,
-   "sha256": "f5454c0031266c19bf4240e0883db197d76afba1a6985965d98165285dbbc0a1",
-   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v301-offline-full/engine.js"
+   "size": 1150896,
+   "sha256": "077017f78bec371c68bb88505f323a0b76dd5d2fd00761d3ecae03ae18b0f77b",
+   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v301-offline-full/engine-v309.js"
   },
   {
    "name": "core.js",
-   "size": 385517,
-   "sha256": "d08a9a3e4eedc53a4695eb45c0afe0da7abd9b98d3acbd7e64acb45039b762c3",
-   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v301-offline-full/core-v308.js"
+   "size": 386391,
+   "sha256": "72df58e35f0d8ada932ac4ae666227d135b1a6a1bb8cfec408c381d7b7e33118",
+   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v301-offline-full/core-v309.js"
   },
   {
    "name": "updater-lib.js",
