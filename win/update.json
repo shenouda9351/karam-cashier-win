@@ -1,0 +1,31 @@
+{
+ "app_version": 306,
+ "bootstrap": 1,
+ "notes": "v306: engine fix + update menu",
+ "files": [
+  {
+   "name": "engine.js",
+   "size": 1150660,
+   "sha256": "f5454c0031266c19bf4240e0883db197d76afba1a6985965d98165285dbbc0a1",
+   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v301-offline-full/engine.js"
+  },
+  {
+   "name": "core.js",
+   "size": 379555,
+   "sha256": "f2d1da93f3ca3595272eacb05db093de42787503b0788b93b5ce0612a830f652",
+   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v301-offline-full/core.js"
+  },
+  {
+   "name": "updater-lib.js",
+   "size": 5332,
+   "sha256": "9f6795383ffbc07fb39dc0dcde9625f72025aec225663b45d07fe550ba78b151",
+   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v301-offline-full/updater-lib.js"
+  },
+  {
+   "name": "preload.js",
+   "size": 1251,
+   "sha256": "671e4e0039a186a5449fd571eb3fcfbaec04086df418998a70fe0ed1908ca29e",
+   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v301-offline-full/preload.js"
+  }
+ ]
+}
