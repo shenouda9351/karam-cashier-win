@@ -1,7 +1,7 @@
 {
- "app_version": 306,
+ "app_version": 308,
  "bootstrap": 1,
- "notes": "v306: engine fix + update menu",
+ "notes": "v308: engine guard catches a present-but-old engine (build marker), Arabic message before any load",
  "files": [
   {
    "name": "engine.js",
@@ -11,9 +11,9 @@
   },
   {
    "name": "core.js",
-   "size": 379555,
-   "sha256": "f2d1da93f3ca3595272eacb05db093de42787503b0788b93b5ce0612a830f652",
-   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v301-offline-full/core.js"
+   "size": 381230,
+   "sha256": "6ac117b638ea1c2516e227517ab2938ce62fe649475b271a5103f9b7290d477e",
+   "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v301-offline-full/core-v308.js"
   },
   {
    "name": "updater-lib.js",
