@@ -1,7 +1,7 @@
 {
  "app_version": 308,
  "bootstrap": 1,
- "notes": "v308: engine guard catches a present-but-old engine (build marker), Arabic message before any load",
+ "notes": "v308: refuses a foreign server on 47831 (kills the port owner, message is last resort), engine must carry our build marker, staged engine without the marker is ignored, menu bar visible without Alt + Ctrl+Shift+U",
  "files": [
   {
    "name": "engine.js",
@@ -11,8 +11,8 @@
   },
   {
    "name": "core.js",
-   "size": 381230,
-   "sha256": "6ac117b638ea1c2516e227517ab2938ce62fe649475b271a5103f9b7290d477e",
+   "size": 385517,
+   "sha256": "d08a9a3e4eedc53a4695eb45c0afe0da7abd9b98d3acbd7e64acb45039b762c3",
    "url": "https://github.com/shenouda9351/karam-cashier-win/releases/download/v301-offline-full/core-v308.js"
   },
   {
